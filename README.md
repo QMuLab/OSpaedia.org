@@ -130,7 +130,7 @@ For questions, comments, or suggestions, please contact:
 
 The Hong Kong Polytechnic University
 
-Email: quan hua.mu@polyu.edu.hk
+Email: quanhua.mu@polyu.edu.hk
 
 ## Acknowledgements
 
