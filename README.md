@@ -26,7 +26,7 @@ This repository contains the source code for the OSpaedia web portal and its ass
 ## Repository Structure
 
 ```text
-OSpaedia/
+OSpaedia.org/
 ├── website/
 │   ├── index.html
 │   ├── logo.yellow.png
@@ -42,8 +42,7 @@ OSpaedia/
 │   │   └── app.R
 │   └── spatial/
 │       └── app.R
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 - `website/`: Source code and image assets for the OSpaedia web portal.
